@@ -11,3 +11,5 @@ UI:
 * Status window
 * User profile, email notifications configuration
 
+
+[Sample JSON payload](Use Cases)
